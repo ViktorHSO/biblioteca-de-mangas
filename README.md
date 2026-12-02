@@ -1,4 +1,4 @@
-<h1 align="center">📚 Biblioteca de Mangás</h1>
+<h1 align="center">Biblioteca de Mangás</h1>
 
 <p align="center">
   Aplicação completa para catalogar e ler mangás: uma API REST em FastAPI e um site de leitura em React, com catálogo, ranking, leitor de capítulos e área de administrador.
@@ -19,14 +19,14 @@
 </p>
 
 <p align="center">
-  <a href="https://biblioteca-de-mangas.onrender.com"><b>🌐 Abrir o site</b></a>
+  <a href="https://biblioteca-de-mangas.onrender.com"><b>Abrir o site</b></a>
   &nbsp;·&nbsp;
-  <a href="https://biblioteca-de-mangas-api.onrender.com/docs"><b>📘 Documentação da API (Swagger)</b></a>
+  <a href="https://biblioteca-de-mangas-api.onrender.com/docs"><b>Documentação da API (Swagger)</b></a>
 </p>
 
-> ✅ **Projeto funcional:** a API e o site de leitura estão completos e testados. As próximas melhorias estão em [Próximos passos](#proximos-passos).
+> **Projeto funcional:** a API e o site de leitura estão completos e testados. As próximas melhorias estão em [Próximos passos](#proximos-passos).
 
-> ⏳ O site e a API estão no plano gratuito do Render: se ninguém acessou nos últimos 15 minutos, a primeira visita pode levar uns 30 segundos para carregar.
+> O site e a API estão no plano gratuito do Render: se ninguém acessou nos últimos 15 minutos, a primeira visita pode levar uns 30 segundos para carregar.
 
 <p align="center">
   <img src="docs/screenshots/home.png" alt="Página inicial com banner de destaques, novos capítulos e séries em alta" width="900" />
@@ -34,7 +34,7 @@
 
 ---
 
-## 📖 Sobre o projeto
+## Sobre o projeto
 
 O **Biblioteca de Mangás** é um projeto pessoal criado para organizar e consultar uma coleção de mangás: título, autor, gênero, sinopse, status de leitura (quero ler / lendo / concluído) e os capítulos de cada obra.
 
@@ -42,30 +42,30 @@ O visual segue o estilo dos sites de leitura de mangá: página inicial com dest
 
 O objetivo é praticar o desenvolvimento de uma aplicação completa, do banco de dados à interface, com atenção a segurança, testes e organização de código — servindo também como projeto de portfólio.
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
 **Site (React)**
-- ✅ Página inicial com banner de destaques, novos capítulos, séries em alta e adicionadas recentemente
-- ✅ Catálogo com busca, filtros (gênero, status, tipo), ordenação e paginação guardados na URL
-- ✅ Busca rápida com o atalho **Ctrl+K**, navegável pelo teclado
-- ✅ Ranking das séries mais vistas e página de lançamentos
-- ✅ Leitor de capítulos em rolagem vertical, com anterior/próximo pelas setas **← →** e progresso de leitura salvo
-- ✅ Área do administrador: cadastro, edição e exclusão de mangás e capítulos, com a capa e as páginas escolhidas do computador ou por link
-- ✅ Site em **português, inglês e espanhol**: seletor de idioma no cabeçalho (a escolha fica salva no navegador)
-- ✅ Layout responsivo com menu para celular, carregamento com *skeletons* e avisos de sucesso/erro
+- Página inicial com banner de destaques, novos capítulos, séries em alta e adicionadas recentemente
+- Catálogo com busca, filtros (gênero, status, tipo), ordenação e paginação guardados na URL
+- Busca rápida com o atalho **Ctrl+K**, navegável pelo teclado
+- Ranking das séries mais vistas e página de lançamentos
+- Leitor de capítulos em rolagem vertical, com anterior/próximo pelas setas **← →** e progresso de leitura salvo
+- Área do administrador: cadastro, edição e exclusão de mangás e capítulos, com a capa e as páginas escolhidas do computador ou por link
+- Site em **português, inglês e espanhol**: seletor de idioma no cabeçalho (a escolha fica salva no navegador)
+- Layout responsivo com menu para celular, carregamento com *skeletons* e avisos de sucesso/erro
 
 **API (FastAPI)**
-- ✅ CRUD completo de mangás e capítulos (1:N), com as páginas de imagem de cada capítulo
-- ✅ Envio de capas (até 5 MB) e de páginas de capítulos (até 10 MB cada, em lotes), em JPG, PNG ou WEBP, com o tipo conferido pelo conteúdo do arquivo
-- ✅ Busca com filtros combináveis (título, autor, gênero, status, tipo), ordenação e paginação
-- ✅ Título e sinopse traduzíveis por mangá e gêneros traduzidos automaticamente, no idioma do cabeçalho `Accept-Language`
-- ✅ Ranking por visualizações, destaques, mangás atualizados, lançamentos e lista de gêneros
-- ✅ Login de administrador com JWT: leitura pública, escrita protegida
-- ✅ Servidor **MCP** em `/mcp` ([fastapi-mcp](https://github.com/tadata-org/fastapi_mcp)): assistentes de IA compatíveis podem consultar o catálogo e cadastrar mangás e capítulos
-- ✅ Testes automatizados com pytest (SQLite e MySQL/MariaDB)
-- ✅ Documentação automática via Swagger
+- CRUD completo de mangás e capítulos (1:N), com as páginas de imagem de cada capítulo
+- Envio de capas (até 5 MB) e de páginas de capítulos (até 10 MB cada, em lotes), em JPG, PNG ou WEBP, com o tipo conferido pelo conteúdo do arquivo
+- Busca com filtros combináveis (título, autor, gênero, status, tipo), ordenação e paginação
+- Título e sinopse traduzíveis por mangá e gêneros traduzidos automaticamente, no idioma do cabeçalho `Accept-Language`
+- Ranking por visualizações, destaques, mangás atualizados, lançamentos e lista de gêneros
+- Login de administrador com JWT: leitura pública, escrita protegida
+- Servidor **MCP** em `/mcp` ([fastapi-mcp](https://github.com/tadata-org/fastapi_mcp)): assistentes de IA compatíveis podem consultar o catálogo e cadastrar mangás e capítulos
+- Testes automatizados com pytest (SQLite e MySQL/MariaDB)
+- Documentação automática via Swagger
 
-## 📸 Capturas de tela
+## Capturas de tela
 
 <table>
   <tr>
@@ -84,7 +84,7 @@ O objetivo é praticar o desenvolvimento de uma aplicação completa, do banco d
 
 <sub>As capas que aparecem nas imagens pertencem aos respectivos autores e editoras e foram usadas apenas para demonstrar a interface.</sub>
 
-## 🛠️ Tecnologias utilizadas
+## Tecnologias utilizadas
 
 **Back-end**
 - [Python](https://www.python.org/)
@@ -105,7 +105,7 @@ O objetivo é praticar o desenvolvimento de uma aplicação completa, do banco d
 - [Axios](https://axios-http.com/) (requisições à API)
 - [ESLint](https://eslint.org/) com as regras de hooks do React
 
-## 📂 Estrutura do projeto
+## Estrutura do projeto
 
 ```
 biblioteca-de-mangas/
@@ -137,7 +137,7 @@ biblioteca-de-mangas/
 └── docs/screenshots/        # imagens deste README
 ```
 
-## ⚙️ Como rodar o projeto
+## Como rodar o projeto
 
 ### Com Docker (mais rápido)
 
@@ -258,37 +258,37 @@ Outros comandos: `npm run lint` (verifica o código) e `npm run build` (gera a v
 | `Ctrl` + `K` | qualquer página | Abre a busca rápida (`↑` `↓` escolhem, `Enter` abre, `Esc` fecha) |
 | `←` / `→` | leitor | Capítulo anterior / próximo |
 
-## 📌 Endpoints principais
+## Endpoints principais
 
-🔒 = exige login de administrador (`Authorization: Bearer <token>`)
+A coluna **Auth** indica as rotas que exigem login de administrador (`Authorization: Bearer <token>`)
 
-| Método | Rota | Descrição |
-|--------|------|-----------|
-| POST | `/auth/login` | Login do administrador (retorna o token JWT) |
-| GET | `/auth/me` 🔒 | Dados do administrador logado |
-| GET | `/mangas/` | Lista mangás (filtros, ordenação e paginação) |
-| GET | `/mangas/ranking` | Mais vistos |
-| GET | `/mangas/destaques` | Mangás em destaque |
-| GET | `/mangas/atualizados` | Mangás com capítulo novo, com os 2 últimos capítulos |
-| GET | `/mangas/generos` | Lista de gêneros cadastrados |
-| GET | `/mangas/{id}` | Mangá com a lista de capítulos |
-| GET | `/mangas/{id}/edicao` 🔒 | Mangá como foi cadastrado (texto original + traduções) |
-| POST | `/mangas/` 🔒 | Cadastra um mangá |
-| PUT | `/mangas/{id}` 🔒 | Atualiza um mangá |
-| POST | `/mangas/{id}/capa` 🔒 | Envia a imagem da capa (`multipart/form-data`, campo `arquivo`) |
-| DELETE | `/mangas/{id}` 🔒 | Remove um mangá (e seus capítulos) |
-| POST | `/mangas/{id}/visualizar` | Conta uma visualização |
-| GET | `/capitulos/recentes` | Últimos capítulos lançados (paginado) |
-| GET | `/capitulos/manga/{manga_id}` | Capítulos de um mangá |
-| GET | `/capitulos/{id}` | Capítulo com páginas e navegação (anterior/próximo) |
-| POST | `/capitulos/` 🔒 | Cadastra um capítulo |
-| PUT | `/capitulos/{id}` 🔒 | Atualiza um capítulo |
-| PUT | `/capitulos/{id}/paginas` 🔒 | Define as páginas (URLs das imagens) |
-| POST | `/capitulos/{id}/paginas/arquivos` 🔒 | Envia imagens de páginas, acrescentadas no fim (`multipart/form-data`, campo `arquivos`) |
-| DELETE | `/capitulos/{id}` 🔒 | Remove um capítulo |
-| POST | `/capitulos/{id}/visualizar` | Conta uma leitura |
+| Método | Rota | Auth | Descrição |
+|---|---|:---:|---|
+| POST | `/auth/login` |  | Login do administrador (retorna o token JWT) |
+| GET | `/auth/me` | Sim | Dados do administrador logado |
+| GET | `/mangas/` |  | Lista mangás (filtros, ordenação e paginação) |
+| GET | `/mangas/ranking` |  | Mais vistos |
+| GET | `/mangas/destaques` |  | Mangás em destaque |
+| GET | `/mangas/atualizados` |  | Mangás com capítulo novo, com os 2 últimos capítulos |
+| GET | `/mangas/generos` |  | Lista de gêneros cadastrados |
+| GET | `/mangas/{id}` |  | Mangá com a lista de capítulos |
+| GET | `/mangas/{id}/edicao` | Sim | Mangá como foi cadastrado (texto original + traduções) |
+| POST | `/mangas/` | Sim | Cadastra um mangá |
+| PUT | `/mangas/{id}` | Sim | Atualiza um mangá |
+| POST | `/mangas/{id}/capa` | Sim | Envia a imagem da capa (`multipart/form-data`, campo `arquivo`) |
+| DELETE | `/mangas/{id}` | Sim | Remove um mangá (e seus capítulos) |
+| POST | `/mangas/{id}/visualizar` |  | Conta uma visualização |
+| GET | `/capitulos/recentes` |  | Últimos capítulos lançados (paginado) |
+| GET | `/capitulos/manga/{manga_id}` |  | Capítulos de um mangá |
+| GET | `/capitulos/{id}` |  | Capítulo com páginas e navegação (anterior/próximo) |
+| POST | `/capitulos/` | Sim | Cadastra um capítulo |
+| PUT | `/capitulos/{id}` | Sim | Atualiza um capítulo |
+| PUT | `/capitulos/{id}/paginas` | Sim | Define as páginas (URLs das imagens) |
+| POST | `/capitulos/{id}/paginas/arquivos` | Sim | Envia imagens de páginas, acrescentadas no fim (`multipart/form-data`, campo `arquivos`) |
+| DELETE | `/capitulos/{id}` | Sim | Remove um capítulo |
+| POST | `/capitulos/{id}/visualizar` |  | Conta uma leitura |
 
-## 🤖 Servidor MCP
+## Servidor MCP
 
 A API também é um servidor [MCP](https://modelcontextprotocol.io) (Model Context Protocol), montado em `/mcp` com o [fastapi-mcp](https://github.com/tadata-org/fastapi_mcp). Com ele, um assistente de IA compatível (como o Claude) chama as rotas da API como ferramentas, com os mesmos schemas e validações do Swagger.
 
@@ -308,7 +308,7 @@ Ficam de fora o login, as exclusões, os envios de arquivo e os contadores de vi
 
 A chave dá acesso de administrador às ferramentas de escrita, então trate-a como uma senha. Para revogar, troque o valor da variável.
 
-## 🔐 Segurança
+## Segurança
 
 **API**
 - Senhas guardadas apenas como hash **bcrypt**; login com token **JWT** assinado e com expiração.
@@ -332,7 +332,7 @@ A chave dá acesso de administrador às ferramentas de escrita, então trate-a c
 
 <a id="proximos-passos"></a>
 
-## 🗺️ Próximos passos
+## Próximos passos
 
 - [x] Interface completa em React (estilo site de leitura, com leitor de capítulos)
 - [x] Autenticação de administrador
@@ -347,7 +347,7 @@ A chave dá acesso de administrador às ferramentas de escrita, então trate-a c
 - [x] Site em português, inglês e espanhol
 - [x] Servidor MCP para cadastrar pelo assistente de IA
 
-## 👤 Autor
+## Autor
 
 **Victor Hugo Sousa Oliveira**
 
